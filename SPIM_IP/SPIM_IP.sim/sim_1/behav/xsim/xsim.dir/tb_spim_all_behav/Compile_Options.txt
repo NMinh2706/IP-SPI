@@ -1,0 +1,1 @@
+--incr --debug "typical" --relax --mt "2" -L "xil_defaultlib" -L "secureip" --snapshot "tb_spim_all_behav" "xil_defaultlib.tb_spim_all" -log "elaborate.log" 

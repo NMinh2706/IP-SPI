@@ -1,0 +1,14 @@
+# compile vhdl design source files
+vhdl xil_defaultlib  \
+"../../../../SPIM_AXI_TEST.ip_user_files/bd/design_1/ipshared/be64/src/spi_clk_gen.vhd" \
+"../../../../SPIM_AXI_TEST.ip_user_files/bd/design_1/ipshared/be64/src/spi_ctrl.vhd" \
+"../../../../SPIM_AXI_TEST.ip_user_files/bd/design_1/ipshared/be64/src/spi_shift_tx.vhd" \
+"../../../../SPIM_AXI_TEST.ip_user_files/bd/design_1/ipshared/be64/src/spi_shift_rx.vhd" \
+"../../../../SPIM_AXI_TEST.ip_user_files/bd/design_1/ipshared/be64/src/spi_master.vhd" \
+"../../../../SPIM_AXI_TEST.ip_user_files/bd/design_1/ipshared/be64/hdl/spim_ip_v1_0_S_AXI.vhd" \
+"../../../../SPIM_AXI_TEST.ip_user_files/bd/design_1/ipshared/be64/hdl/spim_ip_v1_0.vhd" \
+"../../../../SPIM_AXI_TEST.ip_user_files/bd/design_1/ip/design_1_spim_ip_0_0/sim/design_1_spim_ip_0_0.vhd" \
+"../../../../SPIM_AXI_TEST.ip_user_files/bd/design_1/ip/design_1_rst_clk_wiz_100M_0/sim/design_1_rst_clk_wiz_100M_0.vhd" \
+
+# Do not sort compile order
+nosort

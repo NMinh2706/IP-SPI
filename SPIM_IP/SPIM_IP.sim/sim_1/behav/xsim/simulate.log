@@ -1,0 +1,17 @@
+Time resolution is 1 ps
+Note: PASS W=8 cpol='0' cpha='0'
+Time: 9475 ns  Iteration: 0  Process: /tb_spim_all/t8/stim  File: D:/Vivado Project/SPIM_IP/SPIM_IP.srcs/sim_1/new/tb_spim_core.vhd
+Note: PASS W=16 cpol='0' cpha='0'
+Time: 17475 ns  Iteration: 0  Process: /tb_spim_all/t16/stim  File: D:/Vivado Project/SPIM_IP/SPIM_IP.srcs/sim_1/new/tb_spim_core.vhd
+Note: PASS W=8 cpol='0' cpha='1'
+Time: 18955 ns  Iteration: 0  Process: /tb_spim_all/t8/stim  File: D:/Vivado Project/SPIM_IP/SPIM_IP.srcs/sim_1/new/tb_spim_core.vhd
+Note: PASS W=8 cpol='1' cpha='0'
+Time: 28435 ns  Iteration: 0  Process: /tb_spim_all/t8/stim  File: D:/Vivado Project/SPIM_IP/SPIM_IP.srcs/sim_1/new/tb_spim_core.vhd
+Note: PASS W=16 cpol='0' cpha='1'
+Time: 34955 ns  Iteration: 0  Process: /tb_spim_all/t16/stim  File: D:/Vivado Project/SPIM_IP/SPIM_IP.srcs/sim_1/new/tb_spim_core.vhd
+Note: PASS W=8 cpol='1' cpha='1'
+Time: 37915 ns  Iteration: 0  Process: /tb_spim_all/t8/stim  File: D:/Vivado Project/SPIM_IP/SPIM_IP.srcs/sim_1/new/tb_spim_core.vhd
+Note: PASS W=16 cpol='1' cpha='0'
+Time: 52435 ns  Iteration: 0  Process: /tb_spim_all/t16/stim  File: D:/Vivado Project/SPIM_IP/SPIM_IP.srcs/sim_1/new/tb_spim_core.vhd
+Note: PASS W=16 cpol='1' cpha='1'
+Time: 69915 ns  Iteration: 0  Process: /tb_spim_all/t16/stim  File: D:/Vivado Project/SPIM_IP/SPIM_IP.srcs/sim_1/new/tb_spim_core.vhd

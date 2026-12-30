@@ -1,0 +1,35 @@
+{
+   "ActiveEmotionalView":"Default View",
+   "Default View_ScaleFactor":"1.5",
+   "Default View_TopLeft":"-84,-13",
+   "ExpandedHierarchyInLayout":"",
+   "guistr":"# # String gsaved with Nlview 7.0r6  2020-01-29 bk=1.5227 VDI=41 GEI=36 GUI=JA:10.0 non-TLS
+#  -string -flagsOSRD
+preplace port port-id_spi_sclk_0 -pg 1 -lvl 3 -x 620 -y 100 -defaultsOSRD
+preplace port port-id_spi_mosi_0 -pg 1 -lvl 3 -x 620 -y 130 -defaultsOSRD
+preplace port port-id_spi_miso_0 -pg 1 -lvl 0 -x 0 -y 20 -defaultsOSRD
+preplace port port-id_sys_clock -pg 1 -lvl 0 -x 0 -y 240 -defaultsOSRD
+preplace port port-id_reset -pg 1 -lvl 0 -x 0 -y 210 -defaultsOSRD
+preplace portBus spi_cs_n_0 -pg 1 -lvl 3 -x 620 -y 160 -defaultsOSRD
+preplace inst axi_vip_0 -pg 1 -lvl 1 -x 130 -y 100 -defaultsOSRD
+preplace inst spim_ip_0 -pg 1 -lvl 2 -x 420 -y 130 -defaultsOSRD
+preplace inst clk_wiz -pg 1 -lvl 1 -x 130 -y 230 -defaultsOSRD
+preplace inst rst_clk_wiz_100M -pg 1 -lvl 2 -x 420 -y 330 -defaultsOSRD
+preplace netloc clk_wiz_clk_out1 1 0 2 20 10 240
+preplace netloc clk_wiz_locked 1 1 1 230 240n
+preplace netloc reset_1 1 0 2 20 310 N
+preplace netloc rst_clk_wiz_100M_peripheral_aresetn 1 0 3 30 30 230 40 590
+preplace netloc spi_miso_0_1 1 0 2 NJ 20 250J
+preplace netloc spim_ip_0_spi_cs_n 1 2 1 600 150n
+preplace netloc spim_ip_0_spi_mosi 1 2 1 N 130
+preplace netloc spim_ip_0_spi_sclk 1 2 1 600 100n
+preplace netloc sys_clock_1 1 0 1 NJ 240
+preplace netloc axi_vip_0_M_AXI 1 1 1 N 100
+levelinfo -pg 1 0 130 420 620
+pagesize -pg 1 -db -bbox -sgen -120 0 760 430
+"
+}
+{
+   "da_board_cnt":"3",
+   "da_clkrst_cnt":"1"
+}

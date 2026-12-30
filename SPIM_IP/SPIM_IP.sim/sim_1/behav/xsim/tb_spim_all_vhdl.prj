@@ -1,0 +1,12 @@
+# compile vhdl design source files
+vhdl xil_defaultlib  \
+"../../../../SPIM_IP.srcs/sources_1/new/spi_clk_gen.vhd" \
+"../../../../SPIM_IP.srcs/sources_1/new/spi_ctrl.vhd" \
+"../../../../SPIM_IP.srcs/sources_1/new/spi_shift_tx.vhd" \
+"../../../../SPIM_IP.srcs/sources_1/new/spi_shift_rx.vhd" \
+"../../../../SPIM_IP.srcs/sources_1/new/spi_master.vhd" \
+"../../../../SPIM_IP.srcs/sim_1/new/tb_spim_core.vhd" \
+"../../../../SPIM_IP.srcs/sim_1/new/tb_spim_all.vhd" \
+
+# Do not sort compile order
+nosort

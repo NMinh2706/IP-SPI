@@ -1,0 +1,10 @@
+Time resolution is 1 ps
+XilinxAXIVIP: Found at Path: tb_spim_axi.DUT.design_1_i.axi_vip_0.inst
+[20285 ns] Ghi TXDATA = a5c3
+[20375 ns] Ghi CTRL (start)
+[37415 ns] STATUS = 00000002 (sau 426 lan doc)
+[37455 ns] RXDATA = 3c96
+PASS: master doc dung 3c96 tu slave
+PASS: slave nhan dung a5c3 tu master
+Executing Axi4 End Of Simulation checks
+$finish called at time : 37455 ns : File "D:/Vivado Project/SPIM_AXI_TEST/SPIM_AXI_TEST.srcs/sim_1/new/tb_spim_axi.sv" Line 96

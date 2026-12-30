@@ -1,0 +1,19 @@
+# compile verilog/system verilog design source files
+sv xil_defaultlib  --include "../../../../SPIM_AXI_TEST.gen/sources_1/bd/design_1/ipshared/ec67/hdl" --include "../../../../SPIM_AXI_TEST.gen/sources_1/bd/design_1/ipshared/7698" --include "D:/Xilinx/Vivado/2022.2/data/xilinx_vip/include" \
+"../../../../SPIM_AXI_TEST.ip_user_files/bd/design_1/ip/design_1_axi_vip_0_0/sim/design_1_axi_vip_0_0_pkg.sv" \
+"../../../../SPIM_AXI_TEST.ip_user_files/bd/design_1/ip/design_1_axi_vip_0_0/sim/design_1_axi_vip_0_0.sv" \
+
+verilog xil_defaultlib  --include "../../../../SPIM_AXI_TEST.gen/sources_1/bd/design_1/ipshared/ec67/hdl" --include "../../../../SPIM_AXI_TEST.gen/sources_1/bd/design_1/ipshared/7698" --include "D:/Xilinx/Vivado/2022.2/data/xilinx_vip/include" \
+"../../../../SPIM_AXI_TEST.ip_user_files/bd/design_1/ip/design_1_clk_wiz_0/design_1_clk_wiz_0_clk_wiz.v" \
+"../../../../SPIM_AXI_TEST.ip_user_files/bd/design_1/ip/design_1_clk_wiz_0/design_1_clk_wiz_0.v" \
+"../../../../SPIM_AXI_TEST.ip_user_files/bd/design_1/sim/design_1.v" \
+"../../../../SPIM_AXI_TEST.gen/sources_1/bd/design_1/hdl/design_1_wrapper.v" \
+
+sv xil_defaultlib  --include "../../../../SPIM_AXI_TEST.gen/sources_1/bd/design_1/ipshared/ec67/hdl" --include "../../../../SPIM_AXI_TEST.gen/sources_1/bd/design_1/ipshared/7698" --include "D:/Xilinx/Vivado/2022.2/data/xilinx_vip/include" \
+"../../../../SPIM_AXI_TEST.srcs/sim_1/new/tb_spim_axi.sv" \
+
+# compile glbl module
+verilog xil_defaultlib "glbl.v"
+
+# Do not sort compile order
+nosort

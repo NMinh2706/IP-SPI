@@ -1,0 +1,13 @@
+0.7
+2020.2
+Oct 14 2022
+05:20:55
+D:/Vivado Project/SPIM_IP/SPIM_IP.sim/sim_1/behav/xsim/glbl.v,1665704903,verilog,,,,glbl,,,,,,,,
+D:/Vivado Project/SPIM_IP/SPIM_IP.srcs/sim_1/new/tb_spim_all.vhd,1797930901,vhdl,,,,tb_spim_all,,,,,,,,
+D:/Vivado Project/SPIM_IP/SPIM_IP.srcs/sim_1/new/tb_spim_core.vhd,1798605629,vhdl,D:/Vivado Project/SPIM_IP/SPIM_IP.srcs/sim_1/new/tb_spim_all.vhd,,,tb_spim_core,,,,,,,,
+D:/Vivado Project/SPIM_IP/SPIM_IP.srcs/sources_1/new/spi_clk_gen.vhd,1795771147,vhdl,D:/Vivado Project/SPIM_IP/SPIM_IP.srcs/sources_1/new/spi_master.vhd,,,spi_clk_gen,,,,,,,,
+D:/Vivado Project/SPIM_IP/SPIM_IP.srcs/sources_1/new/spi_ctrl.vhd,1797324510,vhdl,D:/Vivado Project/SPIM_IP/SPIM_IP.srcs/sources_1/new/spi_master.vhd,,,spi_ctrl,,,,,,,,
+D:/Vivado Project/SPIM_IP/SPIM_IP.srcs/sources_1/new/spi_master.vhd,1797933225,vhdl,D:/Vivado Project/SPIM_IP/SPIM_IP.srcs/sim_1/new/tb_spim_core.vhd,,,spi_master,,,,,,,,
+D:/Vivado Project/SPIM_IP/SPIM_IP.srcs/sources_1/new/spi_shift_rx.vhd,1795774749,vhdl,D:/Vivado Project/SPIM_IP/SPIM_IP.srcs/sources_1/new/spi_master.vhd,,,spi_shift_rx,,,,,,,,
+D:/Vivado Project/SPIM_IP/SPIM_IP.srcs/sources_1/new/spi_shift_tx.vhd,1795946623,vhdl,D:/Vivado Project/SPIM_IP/SPIM_IP.srcs/sources_1/new/spi_master.vhd,,,spi_shift_tx,,,,,,,,
+D:/Vivado Project/SPIM_IP/SPIM_IP.srcs/sources_1/new/tb_spi_master.vhd,1798605115,vhdl,,,,tb_spi_master,,,,,,,,
